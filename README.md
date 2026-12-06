@@ -1,9 +1,35 @@
 # One Line to Your Past Self Before That Trade
 
-[![make.fun](https://make.fun/badge/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966.svg)](https://make.fun/competitions/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966)
-[![make.fun rank](https://make.fun/badge/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966/choirunconslet-boop/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966-entry/rank.svg)](https://make.fun/competitions/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966)
-[![make.fun reward](https://make.fun/badge/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966/choirunconslet-boop/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966-entry/reward.svg)](https://make.fun/competitions/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966)
+[![make.fun](https://img.shields.io/badge/make.fun-bounty-7C3AED)](https://make.fun/competitions/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966)
+[![Prize $2](https://img.shields.io/badge/prize-%242-brightgreen)](https://make.fun/competitions/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966)
+[![Deadline 6 Dec 2026](https://img.shields.io/badge/deadline-2026--12--06-red)](https://make.fun/competitions/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966)
 
-One line only: the warning you wish you could send back to yourself right before that one trade. `main.ts` writes it to `/output/entry.txt`.
+One line only: the warning I wish I could send back to myself seconds before
+that one trade — a 25x long opened at 2:47 a.m. because a stranger's chart
+said "send it", liquidated by one wick nine minutes later.
 
-> Past me, don't tap buy on that 100x long at 3 a.m. — it liquidates before sunrise, and rent is due Friday.
+## Entry
+
+`main.ts` writes exactly one line of text to `/output/entry.txt`. No network,
+no input files, no secrets — the line is baked into the program.
+
+## Run
+
+```sh
+node main.ts
+```
+
+The program creates `/output` if needed and writes the line there
+(override with `OUTPUT_PATH` for a local check, e.g.
+`OUTPUT_PATH=/tmp/entry.txt node main.ts`).
+
+## Competition
+
+- Competition: [One Line to Your Past Self Before That Trade](https://make.fun/competitions/u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966)
+- Sponsor: u-jackxyz72
+- Prizes: 1st $1 · 2nd $0.60 · 3rd $0.40
+- Deadline: 2026-12-06 09:25 UTC
+
+## License
+
+MIT — see [LICENSE](LICENSE).
